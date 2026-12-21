@@ -4,6 +4,8 @@
 website/
 ├── index.html              the page
 ├── robots.txt              lets search engines in
+├── sitemap.xml             page list for search engines
+├── CNAME                   the custom domain
 ├── .nojekyll               tells GitHub Pages to serve files as they are
 ├── README.md
 └── assets/
@@ -16,20 +18,14 @@ website/
     └── cv/                 the downloadable CV
 ```
 
-## Put it online with GitHub Pages
+## Hosting
 
-1. In the repository: **Settings → Pages**, source "Deploy from a branch", branch `main`, folder `/ (root)`, then Save.
-2. Custom subdomain: at the domain provider add one record, type `CNAME`, name = the subdomain (for example `ahmad`),
-   value = `designer-haxxan.github.io`. Leave the `@` and `www` records as they are.
-3. In **Settings → Pages → Custom domain**, enter the full subdomain and save.
-4. When the certificate is ready, tick **Enforce HTTPS**.
+Served by GitHub Pages at https://ahmad.eposwala.com/ (branch `main`, folder `/ (root)`).
 
-## After the domain works (for search ranking)
-
-- Add the canonical and `og:url` tags shown in the comment near the top of `index.html`.
-- Add the site in Google Search Console and request indexing.
-- Link to the site from your LinkedIn and GitHub profiles.
-- Publish regularly; new useful content helps more than meta keywords, which Google ignores.
+- DNS: `CNAME` record `ahmad` → `designer-haxxan.github.io`. Leave the `@` and `www` records as they are.
+- The `CNAME` file in this repository holds the custom domain. Keep it.
+- In **Settings → Pages**, tick **Enforce HTTPS** once the certificate is ready.
+- For search ranking: add the site to Google Search Console, submit `sitemap.xml`, and link to it from LinkedIn and GitHub.
 
 ## Updating
 
