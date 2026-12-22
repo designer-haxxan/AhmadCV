@@ -213,7 +213,24 @@
   :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .caret { animation: none; } }
 
+  /* mobile menu button: hidden on desktop */
+  .menu-btn { display: none; width: 44px; height: 44px; margin-right: -8px; padding: 0; background: none; border: 0; border-radius: 8px; color: var(--text); cursor: pointer; align-items: center; justify-content: center; }
+  .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 22px; height: 2px; background: currentColor; border-radius: 2px; transition: transform .2s, opacity .2s; }
+  .menu-btn span { position: relative; }
+  .menu-btn span::before, .menu-btn span::after { content: ""; position: absolute; left: 0; }
+  .menu-btn span::before { top: -7px; }
+  .menu-btn span::after { top: 7px; }
+  .menu-btn[aria-expanded="true"] span { background: transparent; }
+  .menu-btn[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
+
   @media (max-width: 860px) {
+    .menu-btn { display: inline-flex; }
+    nav ul { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 8px 20px 16px; background: #0a0e17; border-bottom: 1px solid var(--line); max-height: calc(100vh - 56px); overflow-y: auto; }
+    nav ul.open { display: flex; }
+    nav ul a { display: block; padding: 14px 4px; font-size: 15px; border-bottom: 1px solid var(--line); }
+    nav ul li:last-child a { border-bottom: 0; }
+    section[id], #top { scroll-margin-top: 64px; }
     .hero { grid-template-columns: 1fr; padding-top: 40px; gap: 32px; }
     .stats { grid-template-columns: repeat(2, 1fr); }
     .cards { grid-template-columns: 1fr 1fr; }
@@ -222,6 +239,16 @@
     .entry { grid-template-columns: 1fr; gap: 6px; }
   }
   @media (max-width: 560px) {
+    .wrap { padding: 0 16px; }
+    .lead { font-size: 16px; max-width: none; }
+    /* buttons: two per row, easy to tap */
+    .btns { gap: 8px; }
+    .btns .btn { flex: 1 1 calc(50% - 4px); min-width: 0; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; text-align: center; padding: 10px 12px; font-size: 14px; }
+    .btns .btn.primary { flex-basis: 100%; }
+    .btns .btn { overflow-wrap: anywhere; }
+    .ident { gap: 12px; }
+    .avatar { width: 76px; height: 76px; }
+    .console { border-radius: 10px; }
     .cards { grid-template-columns: 1fr; }
     .vgrid { grid-template-columns: 1fr; }
     .req { flex-direction: column; gap: 2px; }
@@ -234,7 +261,8 @@
   <div class="wrap">
     <nav aria-label="Primary">
       <a class="logo" href="#top"><img src="assets/favicon.svg" alt="" width="26" height="26"><span>ahmad<span>.</span>dev</span></a>
-      <ul>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+      <ul id="nav-links">
         <li><a href="#top">home</a></li>
         <li><a href="#stack">stack</a></li>
         <li><a href="#experience">experience</a></li>
@@ -707,6 +735,21 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(EMAIL).then(done, function () { window.location.href = "mailto:" + EMAIL; });
     else window.location.href = "mailto:" + EMAIL;
   });
+  // Mobile menu
+  (function () {
+    var btn = document.querySelector(".menu-btn"), list = document.getElementById("nav-links");
+    function setOpen(open) {
+      list.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    }
+    btn.addEventListener("click", function () { setOpen(!list.classList.contains("open")); });
+    list.addEventListener("click", function (e) { if (e.target.closest("a")) setOpen(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+    document.addEventListener("click", function (e) { if (!e.target.closest("nav")) setOpen(false); });
+    window.matchMedia("(min-width: 861px)").addEventListener("change", function () { setOpen(false); });
+  })();
+
   // Click-to-play: videos load only when played, so the page stays fast.
   function mountFrame(card, src, allow) {
     var media = card.querySelector(".media");
