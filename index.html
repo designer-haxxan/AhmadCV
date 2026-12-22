@@ -1,268 +1,728 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ahmad Hassan | .NET Developer, Azure &amp; Claude AI Agent Certified</title>
-  <meta name="description" content="Ahmad Hassan is an Azure and Claude Agent certified Senior .NET Developer in Lahore, Pakistan, building AI agents, ASP.NET Core APIs, Azure cloud, healthcare integration, banking and ERP solutions.">
-  <meta name="keywords" content="Ahmad Hassan, Senior .NET Developer, ASP.NET Core Developer, C# Developer, Azure Certified Developer, Azure Solutions Architect, Claude Agent Certified, AI Agent Developer, Generative AI, LLM Integration, EDI, FHIR, Oracle APEX, Odoo, Full Stack Developer Lahore">
-  <meta name="author" content="Ahmad Hassan">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#070b18">
-
-  <link rel="canonical" href="https://ahmad.eposwala.com/">
-  <meta property="og:url" content="https://ahmad.eposwala.com/">
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Ahmad Hassan | .NET, Azure &amp; AI Agent Developer">
-  <meta property="og:description" content="AI agents, ASP.NET Core and Azure solutions. Portfolio, projects, videos and CV.">
-  <meta property="og:image" content="https://ahmad.eposwala.com/assets/images/profile.jpg">
-  <meta name="twitter:card" content="summary">
-
-  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script>document.documentElement.classList.add("js");</script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Ahmad Hassan",
-    "url": "https://ahmad.eposwala.com/",
-    "image": "https://ahmad.eposwala.com/assets/images/profile.jpg",
-    "sameAs": ["https://www.linkedin.com/in/ahmad-hassan-449700238"],
-    "jobTitle": "Senior .NET Developer",
-    "email": "mailto:ahmadhassan4622@gmail.com",
-    "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Government College University, Faisalabad" },
-    "knowsAbout": ["C#", ".NET", "ASP.NET Core", "Microsoft Azure", "AI Agents", "Claude", "Generative AI", "Large Language Models", "EDI X12", "HL7 FHIR", "Oracle APEX", "Odoo"],
-    "hasCredential": [
-      { "@type": "EducationalOccupationalCredential", "name": "Microsoft Certified: Azure Solutions Architect Expert" },
-      { "@type": "EducationalOccupationalCredential", "name": "Microsoft Certified: Azure Developer Associate" },
-      { "@type": "EducationalOccupationalCredential", "name": "Claude Agent Certified" }
-    ]
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmad Hassan | Senior .NET Developer (C#, Azure, SQL Server)</title>
+<meta name="description" content="Ahmad Hassan is a senior .NET developer with 7+ years in C#, ASP.NET Core, SQL Server and Azure. Microservices, EDI and API integrations, CI/CD, plus poultry software and videos at Eposwala.">
+<meta name="author" content="Ahmad Hassan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a0e17">
+<link rel="canonical" href="https://ahmad.eposwala.com/">
+<meta property="og:url" content="https://ahmad.eposwala.com/">
+<meta property="og:image" content="https://ahmad.eposwala.com/assets/profile.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmad Hassan">
+<meta property="og:title" content="Ahmad Hassan | Senior .NET Developer (C#, Azure, SQL Server)">
+<meta property="og:description" content="Senior .NET developer with 7+ years in C#, ASP.NET Core, SQL Server and Azure. Microservices, EDI and API integrations, CI/CD.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ahmad Hassan | Senior .NET Developer">
+<meta name="twitter:description" content="Senior .NET developer with 7+ years in C#, ASP.NET Core, SQL Server and Azure.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ahmad Hassan",
+  "jobTitle": "Senior .NET Developer",
+  "description": "Senior .NET developer with 7+ years in C#, ASP.NET Core, SQL Server and Azure, building microservices, EDI and API integrations and CI/CD pipelines.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Government College University, Faisalabad" },
+  "knowsAbout": ["C#", ".NET", "ASP.NET Core", "SQL Server", "Microsoft Azure", "Microservices", "CQRS", "EDI", "HL7 FHIR", "Azure DevOps", "Power BI", "Microsoft Fabric"],
+  "sameAs": [
+    "https://www.linkedin.com/in/ahmad-hassan-449700238/",
+    "https://github.com/designer-haxxan",
+    "https://www.youtube.com/@eposwala",
+    "https://eposwala.com"
+  ]
+}
+</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0e17;
+    --panel: #111827;
+    --panel-2: #0d1320;
+    --line: #1f2a3d;
+    --text: #e6ebf5;
+    --muted: #8b97ad;
+    --amber: #ffb84d;
+    --cyan: #5ec8f2;
+    --green: #5ee0a0;
+    --str: #a8e6a1;
+    --mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
-  </script>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.6;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 56px 56px;
+    background-attachment: fixed;
+  }
+  body::before {
+    content: ""; position: fixed; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse at 30% 0%, rgba(10,14,23,.2), var(--bg) 75%);
+  }
+  .wrap { position: relative; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  a { color: inherit; }
+
+  /* nav */
+  header { position: sticky; top: 0; z-index: 10; background: rgba(10,14,23,.88); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 56px; }
+  .logo { display: inline-flex; align-items: center; gap: 9px; font-family: var(--mono); font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .logo img { width: 26px; height: 26px; border-radius: 6px; display: block; }
+  .ident { display: flex; align-items: center; gap: 16px; margin-bottom: 4px; }
+  .avatar { width: 92px; height: 92px; border-radius: 50%; object-fit: cover; border: 2px solid var(--amber); box-shadow: 0 0 0 5px rgba(255,184,77,.14); flex: none; }
+  .ident .who { font-family: var(--mono); font-weight: 700; font-size: 16px; margin-bottom: 4px; }
+  .logo span span { color: var(--amber); }
+  nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: none; }
+  nav ul::-webkit-scrollbar { display: none; }
+  nav ul a { font-family: var(--mono); font-size: 13px; color: var(--muted); text-decoration: none; white-space: nowrap; }
+  nav ul a:hover, nav ul a:focus-visible { color: var(--cyan); }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; padding: 64px 0 56px; }
+  .status { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; color: var(--green); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(94,224,160,.18); }
+  h1 { font-size: clamp(34px, 5.4vw, 56px); line-height: 1.06; letter-spacing: -.02em; font-weight: 800; margin: 14px 0 18px; }
+  h1 em { font-style: normal; color: var(--amber); }
+  .lead { color: var(--muted); font-size: 17px; max-width: 46ch; margin: 0 0 24px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { font-family: var(--mono); font-size: 14px; font-weight: 500; padding: 11px 18px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); text-decoration: none; cursor: pointer; }
+  .btn:hover, .btn:focus-visible { border-color: var(--cyan); }
+  .btn.primary { background: var(--amber); border-color: var(--amber); color: #1a1205; font-weight: 700; }
+  .btn.primary:hover { filter: brightness(1.08); }
+
+  /* console */
+  .console { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+  .console-bar { display: flex; align-items: center; gap: 7px; padding: 11px 14px; background: var(--panel-2); border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  .console-bar i { width: 10px; height: 10px; border-radius: 50%; background: #243049; }
+  .console-bar span { margin-left: 8px; }
+  .req { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; font-family: var(--mono); font-size: 13px; border-bottom: 1px solid var(--line); }
+  .req .verb { color: var(--green); }
+  .tabs { display: flex; gap: 8px; padding: 12px 16px 0; flex-wrap: wrap; }
+  .tab { font-family: var(--mono); font-size: 12px; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: transparent; color: var(--muted); cursor: pointer; }
+  .tab[aria-selected="true"] { background: var(--cyan); border-color: var(--cyan); color: #04202c; font-weight: 700; }
+  .tab:hover:not([aria-selected="true"]) { color: var(--text); border-color: var(--muted); }
+  pre.json { margin: 0; padding: 14px 16px 18px; font-family: var(--mono); font-size: 13px; line-height: 1.7; min-height: 340px; max-height: 340px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .k { color: var(--cyan); } .s { color: var(--str); } .n { color: var(--amber); } .p { color: var(--muted); }
+  .caret { display: inline-block; width: 8px; height: 15px; background: var(--amber); vertical-align: -2px; animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* stats */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding-bottom: 56px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .stat b { display: block; font-family: var(--mono); font-size: 26px; color: var(--amber); line-height: 1.2; }
+  .stat span { color: var(--muted); font-size: 13px; }
+
+  /* sections */
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  .eyebrow { font-family: var(--mono); font-size: 14px; color: var(--amber); }
+  h2 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -.02em; line-height: 1.15; margin: 6px 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid rgba(255,184,77,.65); border-radius: 12px; padding: 16px; }
+  .card h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-family: var(--mono); font-size: 15px; }
+  .card h3::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-family: var(--mono); font-size: 12px; padding: 3px 9px; border-radius: 5px; border: 1px solid var(--line); background: var(--panel-2); color: #c7d0e0; }
+
+  .log { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); overflow: hidden; margin-bottom: 24px; }
+  .log-head { padding: 16px 20px; border-bottom: 1px solid var(--line); }
+  .log-head h3 { margin: 0; font-size: 18px; }
+  .log-head p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+  .entry { display: grid; grid-template-columns: 190px 1fr; gap: 20px; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+  .entry:last-child { border-bottom: 0; }
+  .tag { font-family: var(--mono); font-size: 13px; color: var(--amber); }
+  .tag small { display: block; color: var(--muted); font-size: 11px; }
+  .entry h4 { margin: 0 0 4px; font-size: 16px; }
+  .entry p { margin: 0; color: var(--muted); font-size: 14px; }
+
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .project { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .project h3 { margin: 0 0 10px; font-size: 18px; }
+  .project ul { margin: 12px 0 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+  .project li { margin-bottom: 5px; }
+
+  .edu { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .edu .box { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .edu h3 { margin: 0 0 10px; font-family: var(--mono); font-size: 14px; color: var(--amber); }
+  .edu ul { list-style: none; padding: 0; margin: 0; }
+  .edu li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .edu li:last-child { border-bottom: 0; }
+  .edu small { display: block; color: var(--muted); font-size: 13px; }
+
+  .project h3 a { text-decoration: none; }
+  .project li a { color: var(--cyan); text-decoration: none; }
+  .project li a:hover { text-decoration: underline; }
+  .more { display: inline-block; margin-top: 14px; font-family: var(--mono); font-size: 13px; color: var(--amber); text-decoration: none; }
+  .more:hover, .more:focus-visible { text-decoration: underline; }
+
+  .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .post { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .post:hover { border-color: var(--cyan); }
+  .post .cat { font-family: var(--mono); font-size: 12px; color: var(--amber); text-transform: uppercase; letter-spacing: .04em; }
+  .post h3 { margin: 8px 0 10px; font-size: 18px; line-height: 1.3; }
+  .post h3 a { text-decoration: none; }
+  .post h3 a::after { content: ""; position: absolute; inset: 0; }
+  .post { position: relative; }
+  .post p { margin: 0 0 14px; color: var(--muted); font-size: 14px; flex: 1; }
+  .post time, .post .read { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  .blog-more { margin-top: 20px; }
+
+  .audience { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+  .audience .stat { min-width: 190px; }
+  .grp { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 32px 0 14px; font-size: 18px; }
+  .grp small { font-family: var(--mono); font-size: 12px; font-weight: 400; color: var(--muted); }
+  .grp a { font-family: var(--mono); font-size: 13px; font-weight: 400; color: var(--amber); text-decoration: none; }
+  .grp a:hover { text-decoration: underline; }
+  .vgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+  .vcard { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .vcard .media { position: relative; aspect-ratio: 16 / 9; background: #000; }
+  .vcard .media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .vcard.li.playing .media { aspect-ratio: auto; height: 560px; }
+  .vpanel, .yt-play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: var(--text); font-family: var(--mono); font-size: 13px; }
+  .vpanel { background: linear-gradient(135deg, #14203a, #0d1320); }
+  .yt-play { background: transparent; }
+  .vpanel:hover .pbtn, .yt-play:hover .pbtn, .vpanel:focus-visible .pbtn, .yt-play:focus-visible .pbtn { background: var(--amber); color: #1a1205; }
+  .pbtn { width: 52px; height: 52px; border-radius: 50%; background: rgba(255,184,77,.16); border: 2px solid var(--amber); color: var(--amber); display: grid; place-items: center; font-size: 20px; padding-left: 3px; }
+  .yt-thumb { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .85; }
+  .yt-play .pbtn { position: relative; background: rgba(10,14,23,.78); }
+  .vbody { display: flex; flex-direction: column; flex: 1; padding: 16px; }
+  .vbody h4 { margin: 0 0 6px; font-size: 16px; line-height: 1.3; }
+  .vbody p { margin: 0 0 12px; color: var(--muted); font-size: 14px; flex: 1; }
+  .vbody .chips { margin-bottom: 12px; }
+  .vlink { font-family: var(--mono); font-size: 13px; color: var(--amber); text-decoration: none; }
+  .vlink:hover { text-decoration: underline; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-family: var(--mono); font-size: 13px; }
+
+  :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .caret { animation: none; } }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; padding-top: 40px; gap: 32px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .cards { grid-template-columns: 1fr 1fr; }
+    .projects, .edu, .posts { grid-template-columns: 1fr; }
+    .vgrid { grid-template-columns: 1fr 1fr; }
+    .entry { grid-template-columns: 1fr; gap: 6px; }
+  }
+  @media (max-width: 560px) {
+    .cards { grid-template-columns: 1fr; }
+    .vgrid { grid-template-columns: 1fr; }
+    .req { flex-direction: column; gap: 2px; }
+    pre.json { font-size: 12px; min-height: 300px; max-height: 300px; }
+  }
+</style>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="progress" aria-hidden="true"></div>
-  <canvas class="network" aria-hidden="true"></canvas>
-
-  <header class="nav">
-    <a class="brand" href="#top"><span>AH</span><b>Ahmad<i>.NET</i></b></a>
-    <nav id="menu" aria-label="Main">
-      <a href="#dotnet">.NET</a>
-      <a href="#agents">AI Agents</a>
-      <a href="#experience">Journey</a>
-      <a href="#projects">Projects</a>
-      <a href="#certifications">Certificates</a>
-      <a href="#videos">Videos</a>
-      <a href="#content">Content</a>
-      <a href="#contact">Contact</a>
+<body id="top">
+<header>
+  <div class="wrap">
+    <nav aria-label="Primary">
+      <a class="logo" href="#top"><img src="assets/favicon.svg" alt="" width="26" height="26"><span>ahmad<span>.</span>dev</span></a>
+      <ul>
+        <li><a href="#top">home</a></li>
+        <li><a href="#stack">stack</a></li>
+        <li><a href="#experience">experience</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#content">content</a></li>
+        <li><a href="#videos">videos</a></li>
+        <li><a href="#blog">blog</a></li>
+        <li><a href="#education">education</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
     </nav>
-    <button class="search-btn" type="button" aria-label="Search this site">⌕ <span>Search</span> <kbd>Ctrl K</kbd></button>
-    <button class="icon-btn theme-btn" type="button" aria-label="Switch light or dark theme">◐</button>
-    <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
-  </header>
+  </div>
+</header>
 
-  <dialog class="palette" aria-label="Search">
-    <input type="search" placeholder="Search skills, projects, certificates…" aria-label="Search" autocomplete="off">
-    <ul></ul>
-    <p class="hint">Enter to open · Esc to close</p>
-  </dialog>
-
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-text">
-        <p class="pills"><span class="pill azure">✓ Azure Certified</span><span class="pill claude">✦ Claude Agent Certified</span></p>
-        <h1>Ahmad <em>Hassan</em></h1>
-        <p class="headline">Senior .NET Developer</p>
-        <p class="typing">I build <span data-typing="AI agents|ASP.NET Core APIs|Azure cloud solutions|healthcare integrations|ERP systems">AI agents</span></p>
-        <p class="lead">Software developer since 2019 across healthcare, banking, manufacturing and retail. I design cloud solutions, system integrations and AI features, lead teams and work directly with clients.</p>
-        <div class="actions">
-          <a class="btn primary" href="assets/cv/Ahmad_Hassan_CV.pdf" download>⬇ Download CV</a>
-          <a class="btn" href="#projects">See my work</a>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="ident">
+        <img class="avatar" src="assets/profile.jpg" alt="Portrait of Ahmad Hassan" width="92" height="92">
+        <div>
+          <div class="who">Ahmad Hassan</div>
+          <div class="status"><span class="dot"></span> 200 OK &middot; open to remote .NET roles</div>
         </div>
-        <div class="socials" data-socials></div>
       </div>
-
-      <div class="stage">
-        <div class="ring r1" aria-hidden="true"></div>
-        <div class="ring r2" aria-hidden="true"></div>
-        <div class="photo" data-tilt>
-          <img src="assets/images/profile.jpg" width="800" height="800" alt="Ahmad Hassan, Senior .NET Developer">
-        </div>
-        <ul class="orbit" aria-label="Main technologies">
-          <li class="o-net">.NET</li>
-          <li class="o-cs">C#</li>
-          <li class="o-az">Azure</li>
-          <li class="o-cl">✦ Claude</li>
-          <li class="o-ai">AI Agents</li>
-          <li class="o-api">API</li>
-        </ul>
-      </div>
-    </section>
-
-    <div class="marquee" aria-hidden="true">
-      <div>
-        <span>C#</span><span>.NET 8</span><span>ASP.NET Core</span><span>Entity Framework</span><span>Azure Functions</span><span>Service Bus</span><span>Logic Apps</span><span>Cosmos DB</span><span>Claude</span><span>AI Agents</span><span>RAG</span><span>FHIR</span><span>Angular</span><span>React</span><span>Docker</span><span>Azure DevOps</span>
+      <h1>Senior .NET developer building <em>scalable Azure systems</em> end to end.</h1>
+      <p class="lead">7+ years in C#, ASP.NET Core and SQL Server. I build microservices, EDI and API integrations, and the CI/CD pipelines that ship them for healthcare and banking teams.</p>
+      <div class="btns">
+        <a class="btn primary" href="#experience">See my work</a>
+        <a class="btn" href="assets/Ahmad_Hassan_CV.pdf" download="Ahmad_Hassan_CV.pdf">Download CV</a>
+        <a class="btn" id="btn-github" href="#" hidden>GitHub</a>
+        <a class="btn" id="btn-linkedin" href="#" hidden>LinkedIn</a>
       </div>
     </div>
 
-    <ul class="stats reveal">
-      <li><strong data-count="7" data-after="+">7+</strong><span>years building software</span></li>
-      <li><strong data-count="45" data-before="~">~45</strong><span>ERP systems delivered</span></li>
-      <li><strong>4–5</strong><span>developers led</span></li>
-      <li><strong data-count="3">3</strong><span>Azure &amp; Claude certifications</span></li>
-    </ul>
+    <div class="console" role="group" aria-label="API console about Ahmad">
+      <div class="console-bar"><i></i><i></i><i></i><span>api-console</span></div>
+      <div class="req"><span><b class="verb">GET</b> <span id="path">/api/v1/developers/ahmad/profile</span></span><span class="verb">200 OK</span></div>
+      <div class="tabs" role="tablist" aria-label="Endpoints">
+        <button class="tab" role="tab" aria-selected="true" data-ep="profile">/profile</button>
+        <button class="tab" role="tab" aria-selected="false" data-ep="skills">/skills</button>
+        <button class="tab" role="tab" aria-selected="false" data-ep="experience">/experience</button>
+      </div>
+      <pre class="json" id="json" aria-live="polite"></pre>
+    </div>
+  </div>
 
-    <section id="dotnet">
-      <h2 class="reveal"><small>Core platform</small>Built on <em>.NET</em></h2>
-      <div class="duo">
-        <div class="cube-wrap reveal" aria-hidden="true">
-          <div class="cube">
-            <div class="f front net"><b>.NET</b><i>8</i></div>
-            <div class="f back cs"><b>C#</b><i>language</i></div>
-            <div class="f right asp"><b>ASP.NET</b><i>Core</i></div>
-            <div class="f left az"><b>Azure</b><i>cloud</i></div>
-            <div class="f top ef"><b>EF Core</b></div>
-            <div class="f bottom ai"><b>AI</b></div>
-          </div>
-          <div class="shadow"></div>
+  <div class="stats" aria-label="Highlights">
+    <div class="stat"><b>7+</b><span>years with C# and .NET</span></div>
+    <div class="stat"><b>2M+</b><span>EDI transactions a month</span></div>
+    <div class="stat"><b>5M+</b><span>daily transactions designed for</span></div>
+    <div class="stat"><b>70%</b><span>faster deployments with CI/CD</span></div>
+  </div>
+
+  <section id="stack">
+    <div class="eyebrow">/stack</div>
+    <h2>What I work with</h2>
+    <p class="sub">The tools I use day to day.</p>
+    <div class="cards">
+      <div class="card"><h3>backend</h3><div class="chips"><span class="chip">C#</span><span class="chip">.NET 8/7/6</span><span class="chip">ASP.NET Core</span><span class="chip">Web API</span><span class="chip">ASP.NET MVC</span><span class="chip">Web Forms</span><span class="chip">MediatR</span></div></div>
+      <div class="card"><h3>relational databases</h3><div class="chips"><span class="chip">SQL Server (MSSQL)</span><span class="chip">SQL jobs</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">EF Core</span><span class="chip">Dapper</span></div></div>
+      <div class="card"><h3>nosql &amp; cache</h3><div class="chips"><span class="chip">MongoDB</span><span class="chip">Cosmos DB</span><span class="chip">Redis</span><span class="chip">Upstash</span><span class="chip">Azure Table Storage</span></div></div>
+      <div class="card"><h3>analytics &amp; bi</h3><div class="chips"><span class="chip">Microsoft Fabric</span><span class="chip">Power BI</span><span class="chip">Tableau</span></div></div>
+      <div class="card"><h3>integration</h3><div class="chips"><span class="chip">Service Bus</span><span class="chip">Event Hubs</span><span class="chip">Event Grid</span><span class="chip">Logic Apps</span><span class="chip">EDI X12 / EDIFACT</span><span class="chip">HL7 FHIR R4</span><span class="chip">SignalR</span></div></div>
+      <div class="card"><h3>azure</h3><div class="chips"><span class="chip">Functions</span><span class="chip">Durable Functions</span><span class="chip">App Services</span><span class="chip">Blob / Queue Storage</span><span class="chip">AD B2C</span><span class="chip">Document Intelligence</span><span class="chip">Cognitive Search</span></div></div>
+      <div class="card"><h3>devops</h3><div class="chips"><span class="chip">Azure DevOps</span><span class="chip">CI/CD pipelines</span><span class="chip">Git</span><span class="chip">Docker</span><span class="chip">Kubernetes</span></div></div>
+      <div class="card"><h3>architecture</h3><div class="chips"><span class="chip">Microservices</span><span class="chip">CQRS</span><span class="chip">Event sourcing</span><span class="chip">Event-driven design</span><span class="chip">REST API design</span></div></div>
+      <div class="card"><h3>ai</h3><div class="chips"><span class="chip">Azure OpenAI</span><span class="chip">GPT-4 / 4o</span><span class="chip">LangChain</span><span class="chip">Semantic Kernel</span><span class="chip">RAG</span><span class="chip">ML.NET</span></div></div>
+      <div class="card"><h3>frontend</h3><div class="chips"><span class="chip">Angular 16&ndash;18</span><span class="chip">React 18</span><span class="chip">Blazor</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">Bootstrap</span></div></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="eyebrow">/experience</div>
+    <h2>Work log</h2>
+    <p class="sub">Roles and what I shipped, newest first.</p>
+
+    <div class="log">
+      <div class="log-head"><h3>Senior Full Stack .NET Developer &middot; Entecra Technologies</h3><p>Florida, USA &middot; May 2023 &ndash; present</p></div>
+      <div class="entry"><div class="tag">feat(integration)<small>healthcare</small></div><div><h4>EDI integration at 2M+ transactions a month</h4><p>Built the healthcare EDI integration on Azure Logic Apps and Service Bus.</p></div></div>
+      <div class="entry"><div class="tag">chore(ci)<small>azure devops</small></div><div><h4>CI/CD with 95% code coverage</h4><p>Implemented Azure DevOps pipelines that cut deployment time by 70%.</p></div></div>
+      <div class="entry"><div class="tag">feat(ai)<small>azure openai</small></div><div><h4>GPT platform with RAG</h4><p>Architected a custom GPT platform over a 100K+ document corpus, reaching 92% semantic search accuracy.</p></div></div>
+      <div class="entry"><div class="tag">feat(platform)<small>.net 8</small></div><div><h4>Microservices serving 500K+ users</h4><p>Lead enterprise solutions on .NET 8, Azure OpenAI and a microservices architecture.</p></div></div>
+    </div>
+
+    <div class="log">
+      <div class="log-head"><h3>Full Stack .NET Developer &middot; BizTech Minds</h3><p>Lahore, Pakistan &middot; Jan 2022 &ndash; Apr 2023</p></div>
+      <div class="entry"><div class="tag">feat(health)<small>blazor &middot; angular</small></div><div><h4>Hospital and pharmacy systems</h4><p>Healthcare management for 5 hospitals and 30+ pharmacy locations with Blazor Server and Angular 17.</p></div></div>
+      <div class="entry"><div class="tag">feat(finance)<small>cqrs &middot; mediatr</small></div><div><h4>Reconciliation at 1M+ daily transactions</h4><p>Financial reconciliation module built with the CQRS pattern and MediatR.</p></div></div>
+      <div class="entry"><div class="tag">feat(automation)<small>azure</small></div><div><h4>70% less manual data entry</h4><p>Integrated Azure Document Intelligence and the WhatsApp Cloud API.</p></div></div>
+    </div>
+
+    <div class="log">
+      <div class="log-head"><h3>Earlier roles</h3><p>2019 &ndash; 2021</p></div>
+      <div class="entry"><div class="tag">perf(api)<small>lifeflair &middot; 2021</small></div><div><h4>API responses from 800ms to 120ms</h4><p>Redis caching and query tuning on a Laboratory Information System (Angular 16, ASP.NET Core 6) for 15+ labs.</p></div></div>
+      <div class="entry"><div class="tag">feat(reports)<small>allied bank &middot; 2020</small></div><div><h4>Core banking modules and SSRS reports</h4><p>ASP.NET MVC banking modules and automated reports that cut manual reporting time by 80%.</p></div></div>
+      <div class="entry"><div class="tag">feat(pos)<small>softicera &middot; 2019</small></div><div><h4>Clinic and pharmacy software</h4><p>WinForms clinic app on SQL Server and an ASP.NET Web Forms pharmacy POS with automated reordering.</p></div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="eyebrow">/projects</div>
+    <h2>Selected projects</h2>
+    <p class="sub">Larger systems I designed and built.</p>
+    <div class="projects">
+      <article class="project">
+        <h3>Real-time banking transactions</h3>
+        <div class="chips"><span class="chip">.NET 8</span><span class="chip">CQRS</span><span class="chip">Event Hubs</span><span class="chip">Redis</span><span class="chip">Kubernetes</span></div>
+        <ul>
+          <li>5M+ daily transactions with sub-100ms latency using CQRS and event sourcing</li>
+          <li>Redis Premium caching cut database load by 75%</li>
+          <li>ML.NET fraud detection at 94% accuracy</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3>EDI healthcare integration hub</h3>
+        <div class="chips"><span class="chip">Logic Apps</span><span class="chip">Service Bus</span><span class="chip">X12 / EDIFACT</span><span class="chip">HL7 FHIR</span></div>
+        <ul>
+          <li>2M+ transactions a month across 837, 835, 270/271 and 276/277</li>
+          <li>Custom X12/EDIFACT parser at 99.8% accuracy</li>
+          <li>EDI converted to FHIR R4 resources</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3>Infinitus multi-agent platform</h3>
+        <div class="chips"><span class="chip">Azure OpenAI</span><span class="chip">LangChain</span><span class="chip">Durable Functions</span><span class="chip">Cosmos DB</span></div>
+        <ul>
+          <li>50K+ automated tasks a day at 87% success rate</li>
+          <li>Durable workflows with checkpoint and resume</li>
+          <li>100+ tool integrations: Salesforce, SAP, ServiceNow, Microsoft 365</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3>Intelligent document processing</h3>
+        <div class="chips"><span class="chip">Document Intelligence</span><span class="chip">Functions</span><span class="chip">Cognitive Search</span></div>
+        <ul>
+          <li>100K+ documents a month classified and extracted</li>
+          <li>96% extraction accuracy on invoices and medical forms</li>
+          <li>10M+ documents indexed with semantic ranking</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="content">
+    <div class="eyebrow">/content</div>
+    <h2>My content and products</h2>
+    <p class="sub">Software, demos and free tools for poultry farms and small businesses, mostly in Pakistan.</p>
+    <div class="projects">
+      <article class="project">
+        <h3><a href="https://eposwala.com" target="_blank" rel="noopener">Eposwala Poultry</a></h3>
+        <div class="chips"><span class="chip">Broiler</span><span class="chip">Layer</span><span class="chip">Hatchery</span><span class="chip">Feed mill</span><span class="chip">AI Copilot</span></div>
+        <ul>
+          <li>Poultry farm management software for Pakistan's farms</li>
+          <li>Tracks flocks, feed, medicines and vaccines, vet visits, investors and profit</li>
+          <li>AI Copilot answers questions from your farm records</li>
+        </ul>
+        <a class="more" href="https://eposwala.com" target="_blank" rel="noopener">Visit eposwala.com &rarr;</a>
+      </article>
+      <article class="project">
+        <h3><a href="https://www.youtube.com/@eposwala" target="_blank" rel="noopener">Eposwala on YouTube</a></h3>
+        <div class="chips"><span class="chip">Product demos</span><span class="chip">100+ videos</span></div>
+        <ul>
+          <li><a href="https://www.youtube.com/watch?v=ItCi3jAhlFQ" target="_blank" rel="noopener">Complete poultry farm software demo (hen and broiler)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=SH6gGOv6xAc" target="_blank" rel="noopener">Layer Track Pro: egg production management</a></li>
+          <li><a href="https://www.youtube.com/watch?v=BlL_DfXWFoQ" target="_blank" rel="noopener">FeedTrack: feed stock and FCR tracking</a></li>
+        </ul>
+        <a class="more" href="https://www.youtube.com/@eposwala" target="_blank" rel="noopener">Watch the channel &rarr;</a>
+      </article>
+      <article class="project">
+        <h3><a href="https://eposwala.com/poultry-calculators/" target="_blank" rel="noopener">Free poultry calculators</a></h3>
+        <div class="chips"><span class="chip">FCR</span><span class="chip">Egg production</span><span class="chip">Broiler profit</span><span class="chip">Incubation</span></div>
+        <ul>
+          <li>Nine free tools: FCR, hen-day egg production, broiler profit and egg cost</li>
+          <li>Also feed requirement, incubation dates, Pearson square, mortality and stocking density</li>
+          <li>No sign-up needed</li>
+        </ul>
+        <a class="more" href="https://eposwala.com/poultry-calculators/" target="_blank" rel="noopener">Try the calculators &rarr;</a>
+      </article>
+      <article class="project">
+        <h3><a href="https://www.youtube.com/@eposwala/shorts" target="_blank" rel="noopener">POS and business software demos</a></h3>
+        <div class="chips"><span class="chip">POS</span><span class="chip">Pharmacy</span><span class="chip">Fertilizer &amp; seed shop</span></div>
+        <ul>
+          <li>Short demos of sales and POS software for shops, pharmacies and traders</li>
+          <li>Inventory, receipt printing and mobile app workflows</li>
+        </ul>
+        <a class="more" href="https://www.youtube.com/@eposwala/shorts" target="_blank" rel="noopener">Watch the shorts &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="eyebrow">/videos</div>
+    <h2>Videos</h2>
+    <p class="sub">.NET interview questions to camera, AI agent demos and software walkthroughs. Press play to watch here.</p>
+
+    <div class="audience">
+      <div class="stat"><b>3,300+</b><span>followers on LinkedIn</span></div>
+      <div class="stat"><b>115+</b><span>software demo videos on YouTube</span></div>
+    </div>
+
+    <h3 class="grp"><span>.NET interview series <small>on LinkedIn</small></span><a href="https://www.linkedin.com/in/ahmad-hassan-449700238/recent-activity/all/" target="_blank" rel="noopener">More on LinkedIn &rarr;</a></h3>
+    <div class="vgrid">
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7352082538309320704" data-title=".NET Interview Series: real-world questions">
+        <div class="media"><button class="vpanel" type="button" aria-label="Play here: .NET Interview Series: real-world questions"><span class="pbtn">&#9654;</span><span>Play here</span></button></div>
+        <div class="vbody">
+          <h4>.NET Interview Series: real-world questions</h4>
+          <p>The start of a series on questions asked in real interviews for .NET Core, Angular, Azure, MS SQL, Blazor and .NET MAUI roles.</p>
+          <div class="chips"><span class="chip">.NET</span><span class="chip">Angular</span><span class="chip">Azure</span></div>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_dotnet-angular-azure-ugcPost-7352082538309320704-ootV/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
         </div>
-        <div class="code reveal" data-tilt>
-          <div class="code-bar"><i></i><i></i><i></i><span>Program.cs — Claude agent API (example)</span></div>
-<pre><code><span><b>var</b> builder = WebApplication.<u>CreateBuilder</u>(args);</span>
-<span>builder.Services</span>
-<span>    .<u>AddScoped</u>&lt;<s>IAgentService</s>, <s>ClaudeAgentService</s>&gt;();</span>
-<span> </span>
-<span><b>var</b> app = builder.<u>Build</u>();</span>
-<span> </span>
-<span>app.<u>MapPost</u>(<q>/api/agent/ask</q>, <b>async</b> (</span>
-<span>    <s>AgentRequest</s> request, <s>IAgentService</s> agent) =&gt;</span>
-<span>{</span>
-<span>    <b>var</b> reply = <b>await</b> agent.<u>RunAsync</u>(request.Prompt);</span>
-<span>    <b>return</b> Results.<u>Ok</u>(reply);</span>
-<span>});</span>
-<span> </span>
-<span>app.<u>Run</u>();</span></code></pre>
+      </article>
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7352103777748799488" data-title="IEnumerable vs IQueryable vs List in C#">
+        <div class="media"><button class="vpanel" type="button" aria-label="Play here: IEnumerable vs IQueryable vs List in C#"><span class="pbtn">&#9654;</span><span>Play here</span></button></div>
+        <div class="vbody">
+          <h4>IEnumerable vs IQueryable vs List in C#</h4>
+          <p>When to use each, how they behave in memory versus the database, and a real-world example with LINQ and Entity Framework.</p>
+          <div class="chips"><span class="chip">C#</span><span class="chip">LINQ</span><span class="chip">EF Core</span></div>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_dotnet-csharp-interviewquestions-ugcPost-7352103777748799488-1Ya8/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
         </div>
-      </div>
-
-      <h3 class="center reveal">A typical .NET cloud architecture</h3>
-      <div class="stack reveal">
-        <div class="layer l1"><b>Client</b><span>Angular</span><span>React</span><span>Blazor</span><span>WPF</span></div>
-        <div class="layer l2"><b>API</b><span>ASP.NET Core</span><span>Web API</span><span>API Management</span><span>Entra ID</span></div>
-        <div class="layer l3"><b>Services</b><span>Azure Functions</span><span>Service Bus</span><span>Logic Apps</span><span>AI agents</span></div>
-        <div class="layer l4"><b>Data</b><span>SQL Server</span><span>Cosmos DB</span><span>Redis</span><span>Blob Storage</span></div>
-      </div>
-    </section>
-
-    <section id="agents">
-      <h2 class="reveal"><small>Claude Agent Certified</small>AI <em>agents</em> that do real work</h2>
-      <div class="flow reveal">
-        <div class="col">
-          <div class="node">📞 <b>Calls</b><span>member conversations</span></div>
-          <div class="node">📄 <b>Documents</b><span>scans and forms</span></div>
-          <div class="node">💬 <b>Requests</b><span>user prompts</span></div>
+      </article>
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7360785980880003072" data-title="Value types vs reference types in C#">
+        <div class="media"><button class="vpanel" type="button" aria-label="Play here: Value types vs reference types in C#"><span class="pbtn">&#9654;</span><span>Play here</span></button></div>
+        <div class="vbody">
+          <h4>Value types vs reference types in C#</h4>
+          <p>Stack versus heap, how assignment works differently, and real memory behavior with code examples and gotchas.</p>
+          <div class="chips"><span class="chip">C#</span><span class="chip">Memory</span><span class="chip">Interview</span></div>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_dotnet-csharp-valuetypes-ugcPost-7360785980880003072-mxKs/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
         </div>
-        <div class="wire" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div class="core">
-          <div class="orb" aria-hidden="true"><span></span><span></span><span></span>✦</div>
-          <b>AI agent</b><span>Claude and other LLMs</span><span>.NET orchestration</span>
+      </article>
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7334036460116873218" data-title="Video on LinkedIn">
+        <div class="media"><button class="vpanel" type="button" aria-label="Play here: Video on LinkedIn"><span class="pbtn">&#9654;</span><span>Play here</span></button></div>
+        <div class="vbody">
+          <h4>Video on LinkedIn</h4>
+          <p>A video post from my LinkedIn profile.</p>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_ugcPost-7334036460116873218-zfgz/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
         </div>
-        <div class="wire" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div class="col">
-          <div class="node">🔎 <b>OCR</b><span>extract the data</span></div>
-          <div class="node">🔗 <b>APIs</b><span>FHIR, EDI, Salesforce</span></div>
-          <div class="node">☁️ <b>Azure</b><span>store and automate</span></div>
+      </article>
+    </div>
+
+    <h3 class="grp"><span>AI agents and software builds <small>on LinkedIn</small></span></h3>
+    <div class="vgrid">
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7535753157927403520" data-title="Urdu AI sales agent for Pakistani businesses">
+        <div class="media"><button class="vpanel" type="button" aria-label="Play here: Urdu AI sales agent for Pakistani businesses"><span class="pbtn">&#9654;</span><span>Play here</span></button></div>
+        <div class="vbody">
+          <h4>Urdu AI sales agent for Pakistani businesses</h4>
+          <p>An AI agent that makes outbound calls in natural Urdu, introduces the software, handles objections and asks for a demo.</p>
+          <div class="chips"><span class="chip">Voice AI</span><span class="chip">AI agents</span><span class="chip">Urdu</span></div>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_voiceai-aiagents-urdu-ugcPost-7535753157927403520-x_2D/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
         </div>
-      </div>
-      <div class="grid three">
-        <article class="card reveal" data-tilt><span class="ico">🤖</span><h3>AI calling agents</h3><p>Voice agents and member consent workflows in US healthcare.</p></article>
-        <article class="card reveal" data-tilt><span class="ico">🧠</span><h3>LLM integration</h3><p>Large language models connected to business systems with Azure AI Foundry.</p></article>
-        <article class="card reveal" data-tilt><span class="ico">📑</span><h3>Document intelligence</h3><p>OCR pipelines that read documents and file them in Blob Storage.</p></article>
-      </div>
-    </section>
-
-    <section id="experience">
-      <h2 class="reveal"><small>Newest first</small>My <em>journey</em></h2>
-      <ol class="tree">
-        <li class="reveal"><article class="card" data-tilt><span class="tag">Current</span><h3>Senior .NET &amp; AI Developer</h3><p class="org">Hyfatech · Microsoft engagement</p><p>Integrating large language models into internal projects and business workflows.</p></article></li>
-        <li class="reveal"><article class="card" data-tilt><span class="tag">2 years</span><h3>Senior .NET &amp; Azure Developer</h3><p class="org">Entecra Technologies · US client (UnitedHealthcare)</p><p>AI calling agents, OCR pipelines, EDI and FHIR, Salesforce integration and Azure resource management.</p></article></li>
-        <li class="reveal"><article class="card" data-tilt><span class="tag">1 year</span><h3>Team Lead</h3><p class="org">BizTech Minds · Allied Bank</p><p>Led 4–5 developers, moved legacy VB.NET to .NET Core and developed on Temenos T24.</p></article></li>
-        <li class="reveal"><article class="card" data-tilt><span class="tag">1.5 years</span><h3>Full Stack .NET Developer</h3><p class="org">2B Vision Technologies</p><p>Laboratory management and HRMS products on ASP.NET, Angular, React and Azure.</p></article></li>
-        <li class="reveal"><article class="card" data-tilt><span class="tag">1 year</span><h3>.NET Developer</h3><p class="org">Al Shifa International Hospital, Rawalpindi</p><p>HRMS operations, hospital EDI transactions and back-end integrations.</p></article></li>
-        <li class="reveal"><article class="card" data-tilt><h3>Odoo &amp; .NET Developer</h3><p class="org">Saudi Arabian client</p><p>Retail production and inventory solution in Odoo with .NET integrations.</p></article></li>
-        <li class="reveal"><article class="card" data-tilt><span class="tag">From 2019</span><h3>Software Developer</h3><p class="org">Textile mill, Faisalabad</p><p>Oracle 19c and APEX production and sales system, WinForms and WPF tools and a mobile app.</p></article></li>
-      </ol>
-      <p class="center muted">BS Information Technology · Government College University, Faisalabad · 2015–2019</p>
-    </section>
-
-    <section id="projects">
-      <h2 class="reveal"><small>Selected work</small>Key <em>projects</em></h2>
-      <div class="filters reveal" role="group" aria-label="Filter projects">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="ai" aria-pressed="false">AI</button>
-        <button type="button" data-filter="azure" aria-pressed="false">Azure</button>
-        <button type="button" data-filter="dotnet" aria-pressed="false">.NET</button>
-        <button type="button" data-filter="erp" aria-pressed="false">ERP</button>
-      </div>
-      <div class="grid three projects">
-        <article class="card project reveal" data-tags="ai azure" data-tilt><div class="art a1" aria-hidden="true">🤖</div><h3>AI Calling Agents &amp; Document Automation</h3><p>AI calling agents, consent workflows and OCR scanning for a US healthcare client.</p><p class="chips"><span>Azure AI Foundry</span><span>LLMs</span><span>OCR</span></p></article>
-        <article class="card project reveal" data-tags="azure dotnet" data-tilt><div class="art a2" aria-hidden="true">🧬</div><h3>Laboratory Management System &amp; HRMS</h3><p>Test requisition and HR products serving multiple medical-domain clients.</p><p class="chips"><span>ASP.NET Core</span><span>Angular</span><span>Cosmos DB</span></p></article>
-        <article class="card project reveal" data-tags="azure dotnet" data-tilt><div class="art a3" aria-hidden="true">🏦</div><h3>Banking Legacy Modernization</h3><p>Finance applications and file-based logging moved to .NET Core with Azure automation.</p><p class="chips"><span>.NET Core</span><span>VB.NET</span><span>Azure</span></p></article>
-        <article class="card project reveal" data-tags="erp ai" data-tilt><div class="art a4" aria-hidden="true">🧵</div><h3>Textile ERP Web Modernization</h3><p>Desktop production and sales system rebuilt for the web with CRM and AI features.</p><p class="chips"><span>Oracle APEX</span><span>Java</span><span>Generative AI</span></p></article>
-        <article class="card project reveal" data-tags="erp ai" data-tilt><div class="art a5" aria-hidden="true">📷</div><h3>Freelance ERP &amp; Computer Vision</h3><p>Around 45 ERP systems for local businesses, plus AI camera-based counting.</p><p class="chips"><span>ERP</span><span>Computer vision</span><span>Embedded</span></p></article>
-        <article class="card project reveal" data-tags="erp dotnet" data-tilt><div class="art a6" aria-hidden="true">📦</div><h3>Retail Production &amp; Inventory</h3><p>Odoo solution for a Saudi client, integrated with .NET applications.</p><p class="chips"><span>Odoo</span><span>.NET</span><span>Integration</span></p></article>
-      </div>
-    </section>
-
-    <section id="certifications">
-      <h2 class="reveal"><small>Verified skills</small>My <em>certifications</em></h2>
-      <div class="grid three" data-certs>
-        <article class="cert azure reveal" data-tilt><span class="medal" aria-hidden="true">☁</span><p class="issuer">Microsoft Certified</p><h3>Azure Solutions Architect Expert</h3></article>
-        <article class="cert azure reveal" data-tilt><span class="medal" aria-hidden="true">⚙</span><p class="issuer">Microsoft Certified</p><h3>Azure Developer Associate</h3></article>
-        <article class="cert claude reveal" data-tilt><span class="medal" aria-hidden="true">✦</span><p class="issuer">Claude</p><h3>Claude Agent Certified</h3></article>
-      </div>
-    </section>
-
-    <section id="videos">
-      <h2 class="reveal"><small>Watch</small>My <em>videos</em></h2>
-      <div class="grid three" data-videos></div>
-    </section>
-
-    <section id="content">
-      <h2 class="reveal"><small>Read and discuss</small>Content &amp; <em>discussions</em></h2>
-      <div class="grid three" data-posts></div>
-    </section>
-
-    <section id="faq">
-      <h2 class="reveal"><small>Quick answers</small>Common <em>questions</em></h2>
-      <details class="reveal"><summary>What does Ahmad Hassan do?</summary><p>Ahmad is a Senior .NET Developer in Lahore, Pakistan, building ASP.NET Core applications, Azure cloud solutions and AI agents.</p></details>
-      <details class="reveal"><summary>Is Ahmad Azure and Claude certified?</summary><p>Yes: Azure Solutions Architect Expert, Azure Developer Associate and Claude Agent Certified.</p></details>
-      <details class="reveal"><summary>Which industries has he worked in?</summary><p>Healthcare, banking, manufacturing and retail, including EDI and FHIR integration and core banking.</p></details>
-      <details class="reveal"><summary>How can I hire or contact him?</summary><p>Send an email to <a href="mailto:ahmadhassan4622@gmail.com">ahmadhassan4622@gmail.com</a>.</p></details>
-    </section>
-
-    <section id="contact">
-      <div class="contact reveal">
-        <h2>Let's build something</h2>
-        <p>Have a project, a role or a question? Send me an email.</p>
-        <div class="actions">
-          <a class="btn light" href="mailto:ahmadhassan4622@gmail.com">✉ ahmadhassan4622@gmail.com</a>
-          <a class="btn outline" href="assets/cv/Ahmad_Hassan_CV.pdf" download>⬇ Download CV</a>
+      </article>
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7536497201477349377" data-title="Poultry Farm ERP with an AI brain, Munshi">
+        <div class="media"><button class="vpanel" type="button" aria-label="Play here: Poultry Farm ERP with an AI brain, Munshi"><span class="pbtn">&#9654;</span><span>Play here</span></button></div>
+        <div class="vbody">
+          <h4>Poultry Farm ERP with an AI brain, Munshi</h4>
+          <p>Farm managers ask in plain language how many birds were lost this week, what feed costs per bird, or for last week's sales report.</p>
+          <div class="chips"><span class="chip">AI</span><span class="chip">ERP</span><span class="chip">Poultry</span></div>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_ai-agenticai-rag-ugcPost-7536497201477349377-7IHO/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
         </div>
-        <div class="socials" data-socials></div>
+      </article>
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7536185390324457472" data-title="An AI agent that demos business software">
+        <div class="media"><button class="vpanel" type="button" aria-label="Play here: An AI agent that demos business software"><span class="pbtn">&#9654;</span><span>Play here</span></button></div>
+        <div class="vbody">
+          <h4>An AI agent that demos business software</h4>
+          <p>Customers explore live demos of POS, school management, feed mill and invoicing software without needing a sales call.</p>
+          <div class="chips"><span class="chip">AI agents</span><span class="chip">SaaS</span><span class="chip">ERP</span></div>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_ai-agenticai-forwarddeployedengineer-ugcPost-7536185390324457472-t4Yn/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
+        </div>
+      </article>
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:share:7537281924898291713" data-title="AI agents handle client change requests">
+        <div class="media"><button class="vpanel" type="button" aria-label="Read here: AI agents handle client change requests"><span class="pbtn">&#9654;</span><span>Read here</span></button></div>
+        <div class="vbody">
+          <h4>AI agents handle client change requests</h4>
+          <p>How client requests move from a Slack channel to AI agents that refine and apply the change, instead of a traditional dev team.</p>
+          <div class="chips"><span class="chip">AI agents</span><span class="chip">Slack</span><span class="chip">SMEs</span></div>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_ai-agenticai-forwarddeployedengineer-share-7537281924898291713-6MMb/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
+        </div>
+      </article>
+      <article class="vcard li" data-embed="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7539045831937712130" data-title="Software that updates itself from a Slack message">
+        <div class="media"><button class="vpanel" type="button" aria-label="Play here: Software that updates itself from a Slack message"><span class="pbtn">&#9654;</span><span>Play here</span></button></div>
+        <div class="vbody">
+          <h4>Software that updates itself from a Slack message</h4>
+          <p>A client writes a request on Slack and the software updates itself, around the clock. The full workflow, recorded.</p>
+          <div class="chips"><span class="chip">AI agents</span><span class="chip">Slack</span><span class="chip">Automation</span></div>
+          <a class="vlink" href="https://www.linkedin.com/posts/ahmad-hassan-449700238_ai-agenticai-forwarddeployedengineer-ugcPost-7539045831937712130-_MlH/" target="_blank" rel="noopener">Open on LinkedIn &rarr;</a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="grp"><span>Product demos <small>on YouTube</small></span><a href="https://www.youtube.com/@eposwala/videos" target="_blank" rel="noopener">All videos &rarr;</a></h3>
+    <div class="vgrid">
+      <article class="vcard yt" data-id="ItCi3jAhlFQ" data-title="Complete Poultry Farm Management Software Demo">
+        <div class="media"><img class="yt-thumb" loading="lazy" src="https://i.ytimg.com/vi/ItCi3jAhlFQ/hqdefault.jpg" alt=""><button class="yt-play" type="button" aria-label="Play: Complete Poultry Farm Management Software Demo"><span class="pbtn">&#9654;</span></button></div>
+        <div class="vbody">
+          <h4>Complete Poultry Farm Management Software Demo</h4>
+          <p>Hen and broiler farm software, from flocks and feed to sales and accounts. 12 min.</p>
+          <a class="vlink" href="https://www.youtube.com/watch?v=ItCi3jAhlFQ" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+        </div>
+      </article>
+      <article class="vcard yt" data-id="BlL_DfXWFoQ" data-title="FeedTrack: Poultry Feed Management Software">
+        <div class="media"><img class="yt-thumb" loading="lazy" src="https://i.ytimg.com/vi/BlL_DfXWFoQ/hqdefault.jpg" alt=""><button class="yt-play" type="button" aria-label="Play: FeedTrack: Poultry Feed Management Software"><span class="pbtn">&#9654;</span></button></div>
+        <div class="vbody">
+          <h4>FeedTrack: Poultry Feed Management Software</h4>
+          <p>Feed stock, usage and FCR tracking, shown in a full demo. 8 min.</p>
+          <a class="vlink" href="https://www.youtube.com/watch?v=BlL_DfXWFoQ" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+        </div>
+      </article>
+      <article class="vcard yt" data-id="OWkLzgSsvNs" data-title="Cloth Shop and Garment Billing Software Demo">
+        <div class="media"><img class="yt-thumb" loading="lazy" src="https://i.ytimg.com/vi/OWkLzgSsvNs/hqdefault.jpg" alt=""><button class="yt-play" type="button" aria-label="Play: Cloth Shop and Garment Billing Software Demo"><span class="pbtn">&#9654;</span></button></div>
+        <div class="vbody">
+          <h4>Cloth Shop and Garment Billing Software Demo</h4>
+          <p>Digital accounts and billing for a clothing shop, in Roman Urdu. 12 min.</p>
+          <a class="vlink" href="https://www.youtube.com/watch?v=OWkLzgSsvNs" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+        </div>
+      </article>
+      <article class="vcard yt" data-id="0Kxvw4ixmFY" data-title="Ghala Mandi Software: Arhti and Commission Agent Billing">
+        <div class="media"><img class="yt-thumb" loading="lazy" src="https://i.ytimg.com/vi/0Kxvw4ixmFY/hqdefault.jpg" alt=""><button class="yt-play" type="button" aria-label="Play: Ghala Mandi Software: Arhti and Commission Agent Billing"><span class="pbtn">&#9654;</span></button></div>
+        <div class="vbody">
+          <h4>Ghala Mandi Software: Arhti and Commission Agent Billing</h4>
+          <p>A complete billing system demo for grain market commission agents. 7 min.</p>
+          <a class="vlink" href="https://www.youtube.com/watch?v=0Kxvw4ixmFY" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="blog">
+    <div class="eyebrow">/blog</div>
+    <h2>Latest articles</h2>
+    <p class="sub">Poultry farming guides with simple formulas and worked examples, in English and Roman Urdu.</p>
+    <div class="posts">
+      <article class="post">
+        <span class="cat">Feed &amp; FCR</span>
+        <h3><a href="https://eposwala.com/blog/broiler-fcr-kaise-nikalein-aur-kam-karein/" target="_blank" rel="noopener">Broiler FCR kaise nikalein aur FCR kam kaise karein</a></h3>
+        <p>The formula, a simple example, how to turn FCR into rupees, why FCR rises and practical ways to bring it down.</p>
+        <div><time datetime="2026-12-21">21 Dec 2026</time> <span class="read">&middot; 4 min read</span></div>
+      </article>
+      <article class="post">
+        <span class="cat">Hatchery</span>
+        <h3><a href="https://eposwala.com/blog/chicken-egg-incubation-calendar-21-days/" target="_blank" rel="noopener">Chicken Egg Incubation Calendar: 21 Days, Day by Day</a></h3>
+        <p>A day-by-day calendar for incubating chicken eggs: temperature, humidity, turning, candling and moving to the hatcher on day 18.</p>
+        <div><time datetime="2026-12-21">21 Dec 2026</time> <span class="read">&middot; 5 min read</span></div>
+      </article>
+      <article class="post">
+        <span class="cat">Feed &amp; FCR</span>
+        <h3><a href="https://eposwala.com/blog/corrected-fcr-cfcr-poultry-formula/" target="_blank" rel="noopener">Corrected FCR (cFCR) in Poultry: Formula, Meaning and Example</a></h3>
+        <p>What cFCR means, the formula to compare broiler flocks sold at different weights, a worked example and the FCR full form.</p>
+        <div><time datetime="2026-12-21">21 Dec 2026</time> <span class="read">&middot; 6 min read</span></div>
+      </article>
+    </div>
+    <div class="blog-more"><a class="btn" href="https://eposwala.com/blog/" target="_blank" rel="noopener">All articles</a></div>
+  </section>
+
+  <section id="education">
+    <div class="eyebrow">/education</div>
+    <h2>Education and credentials</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="edu">
+      <div class="box">
+        <h3>Degree</h3>
+        <ul><li>BS Information Technology<small>Government College University, Faisalabad &middot; 2015 &ndash; 2019</small></li></ul>
       </div>
-    </section>
-  </main>
+      <div class="box">
+        <h3>Certifications</h3>
+        <ul>
+          <li>Microsoft Certified: Azure Solutions Architect Expert</li>
+          <li>Microsoft Certified: Azure Developer Associate</li>
+          <li>OpenAI API &amp; GPT Integration Specialist</li>
+          <li>Advanced Microservices Architecture with .NET</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  <footer>© <span data-year>2026</span> Ahmad Hassan · .NET · Azure · AI Agents</footer>
-  <button class="to-top" type="button" aria-label="Back to top">↑</button>
+  <section id="contact">
+    <div class="eyebrow">/contact</div>
+    <h2>Let&rsquo;s talk</h2>
+    <p class="sub">The quickest way to reach me is email or LinkedIn. Based in Lahore, Pakistan, working remotely.</p>
+    <div class="btns">
+      <button class="btn primary" id="copy-email" type="button">Copy email</button>
+      <a class="btn" id="mail" href="mailto:ahmadhassan4622@gmail.com">ahmadhassan4622@gmail.com</a>
+      <a class="btn" id="phone" href="tel:+923028863131">+92 302 8863131</a>
+      <a class="btn" href="assets/Ahmad_Hassan_CV.pdf" download="Ahmad_Hassan_CV.pdf">Download CV</a>
+      <a class="btn" id="btn-linkedin-2" href="#" hidden>LinkedIn</a>
+      <a class="btn" id="btn-github-2" href="#" hidden>GitHub</a>
+      <a class="btn" href="https://eposwala.com" target="_blank" rel="noopener">Website</a>
+      <a class="btn" href="https://www.youtube.com/@eposwala" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </section>
+</main>
 
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/effects.js"></script>
+<footer><div class="wrap">&copy; <span id="year"></span> Ahmad Hassan &middot; Lahore, Pakistan</div></footer>
+
+<script>
+  // Add your profile links here. A button only shows when its link is filled in.
+  var LINKS = { github: "https://github.com/designer-haxxan", linkedin: "https://www.linkedin.com/in/ahmad-hassan-449700238/" };
+  var EMAIL = "ahmadhassan4622@gmail.com";
+
+  var DATA = {
+    profile: {
+      name: "Ahmad Hassan",
+      role: "Senior .NET Developer",
+      experience: "7+ years",
+      domains: ["Healthcare", "Banking", "Financial services"],
+      location: "Lahore, Pakistan (remote)",
+      education: "BS Information Technology",
+      certifications: ["Azure Solutions Architect Expert", "Azure Developer Associate"]
+    },
+    skills: {
+      backend: ["C#", ".NET 8/7/6", "ASP.NET Core", "Web API"],
+      databases: ["SQL Server", "PostgreSQL", "MySQL", "MongoDB", "Cosmos DB", "Redis", "Upstash"],
+      analytics: ["Microsoft Fabric", "Power BI", "Tableau"],
+      integration: ["Service Bus", "Logic Apps", "EDI X12", "HL7 FHIR"],
+      cloud: ["Azure Functions", "Event Hubs", "App Services"],
+      devops: ["Azure DevOps", "CI/CD", "Docker", "Kubernetes"]
+    },
+    experience: [
+      { company: "Entecra Technologies", role: "Senior Full Stack .NET Developer", period: "2023 - now" },
+      { company: "BizTech Minds", role: "Full Stack .NET Developer", period: "2022 - 2023" },
+      { company: "LifeFlair Solutions", role: "Full Stack .NET Developer", period: "2021" },
+      { company: "Allied Bank Limited", role: ".NET Developer", period: "2020" },
+      { company: "Softicera Technologies", role: "Junior .NET Developer", period: "2019" }
+    ]
+  };
+
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+
+  function render(v, depth) {
+    var pad = "  ".repeat(depth), pad2 = "  ".repeat(depth + 1);
+    if (Array.isArray(v)) {
+      if (v.every(function (x) { return typeof x === "string"; }) && v.join(", ").length < 46) {
+        return '<span class="p">[</span>' + v.map(function (x) { return '<span class="s">"' + esc(x) + '"</span>'; }).join('<span class="p">, </span>') + '<span class="p">]</span>';
+      }
+      return '<span class="p">[</span>\n' + v.map(function (x) { return pad2 + render(x, depth + 1); }).join('<span class="p">,</span>\n') + "\n" + pad + '<span class="p">]</span>';
+    }
+    if (v && typeof v === "object") {
+      return '<span class="p">{</span>\n' + Object.keys(v).map(function (k) {
+        return pad2 + '<span class="k">"' + esc(k) + '"</span><span class="p">: </span>' + render(v[k], depth + 1);
+      }).join('<span class="p">,</span>\n') + "\n" + pad + '<span class="p">}</span>';
+    }
+    if (typeof v === "number") return '<span class="n">' + v + "</span>";
+    return '<span class="s">"' + esc(v) + '"</span>';
+  }
+
+  var out = document.getElementById("json"), pathEl = document.getElementById("path");
+  function show(ep) {
+    pathEl.textContent = "/api/v1/developers/ahmad/" + ep;
+    out.innerHTML = render(DATA[ep], 0) + ' <span class="caret"></span>';
+    out.scrollTop = 0;
+    document.querySelectorAll(".tab").forEach(function (t) { t.setAttribute("aria-selected", String(t.dataset.ep === ep)); });
+  }
+  document.querySelectorAll(".tab").forEach(function (t) { t.addEventListener("click", function () { show(t.dataset.ep); }); });
+  show("profile");
+
+  [["btn-github", "github"], ["btn-github-2", "github"], ["btn-linkedin", "linkedin"], ["btn-linkedin-2", "linkedin"]].forEach(function (p) {
+    var el = document.getElementById(p[0]);
+    if (LINKS[p[1]]) { el.href = LINKS[p[1]]; el.target = "_blank"; el.rel = "noopener"; el.hidden = false; }
+  });
+
+  document.getElementById("copy-email").addEventListener("click", function () {
+    var b = this;
+    function done() { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy email"; }, 1800); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(EMAIL).then(done, function () { window.location.href = "mailto:" + EMAIL; });
+    else window.location.href = "mailto:" + EMAIL;
+  });
+  // Click-to-play: videos load only when played, so the page stays fast.
+  function mountFrame(card, src, allow) {
+    var media = card.querySelector(".media");
+    var f = document.createElement("iframe");
+    f.src = src;
+    f.title = card.dataset.title;
+    f.allowFullscreen = true;
+    if (allow) f.allow = allow;
+    f.loading = "lazy";
+    media.innerHTML = "";
+    media.appendChild(f);
+    card.classList.add("playing");
+  }
+  document.querySelectorAll(".vcard.li .vpanel").forEach(function (b) {
+    b.addEventListener("click", function () { var c = b.closest(".vcard"); mountFrame(c, c.dataset.embed, ""); });
+  });
+  document.querySelectorAll(".vcard.yt .yt-play").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var c = b.closest(".vcard");
+      mountFrame(c, "https://www.youtube-nocookie.com/embed/" + c.dataset.id + "?autoplay=1&rel=0", "autoplay; encrypted-media; picture-in-picture; fullscreen");
+    });
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
