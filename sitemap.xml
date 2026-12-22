@@ -1,4 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ahmad.eposwala.com/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ahmad.eposwala.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ahmad.eposwala.com/assets/profile.jpg</image:loc>
+      <image:title>Ahmad Hassan, senior .NET developer</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ItCi3jAhlFQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Complete Poultry Farm Management Software Demo</video:title>
+      <video:description>Hen and broiler farm management software demo, from flocks and feed to sales and accounts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ItCi3jAhlFQ</video:player_loc>
+      <video:duration>768</video:duration>
+      <video:publication_date>2026-08-25T10:27:23-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BlL_DfXWFoQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>FeedTrack: Poultry Feed Management Software Demo</video:title>
+      <video:description>Poultry feed management software demo covering feed stock, usage and FCR tracking.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/BlL_DfXWFoQ</video:player_loc>
+      <video:duration>504</video:duration>
+      <video:publication_date>2026-08-19T11:42:22-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OWkLzgSsvNs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cloth Shop and Garment Billing Software Demo</video:title>
+      <video:description>Cloth shop and garment billing software demo in Roman Urdu, covering digital accounts and billing.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OWkLzgSsvNs</video:player_loc>
+      <video:duration>733</video:duration>
+      <video:publication_date>2026-12-18T05:38:05-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/0Kxvw4ixmFY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Ghala Mandi Software: Arhti and Commission Agent Billing Demo</video:title>
+      <video:description>Complete billing system demo for grain market arhti and commission agents.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0Kxvw4ixmFY</video:player_loc>
+      <video:duration>439</video:duration>
+      <video:publication_date>2026-10-15T09:15:53-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+  </url>
 </urlset>
