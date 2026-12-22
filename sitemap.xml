@@ -10,6 +10,15 @@
       <image:title>Ahmad Hassan, senior .NET developer</image:title>
     </image:image>
     <video:video>
+      <video:thumbnail_loc>https://ahmad.eposwala.com/assets/intro-poster.jpg</video:thumbnail_loc>
+      <video:title>Ahmad Hassan: introduction video</video:title>
+      <video:description>A 90-second introduction from Ahmad Hassan, senior .NET developer: .NET Core and legacy .NET, healthcare and fintech EDI, Odoo, Oracle APEX and Salesforce, Angular, Azure and AI agents.</video:description>
+      <video:content_loc>https://ahmad.eposwala.com/assets/intro.mp4</video:content_loc>
+      <video:duration>94</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/ItCi3jAhlFQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Complete Poultry Farm Management Software Demo</video:title>
       <video:description>Hen and broiler farm management software demo, from flocks and feed to sales and accounts.</video:description>

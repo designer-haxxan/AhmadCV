@@ -24,6 +24,21 @@
   "@graph": [
     {
       "@type": "VideoObject",
+      "name": "Ahmad Hassan: introduction video",
+      "description": "A 90-second introduction from Ahmad Hassan, senior .NET developer: .NET Core and legacy .NET, healthcare and fintech EDI, Odoo, Oracle APEX and Salesforce, Angular, Azure and AI agents.",
+      "thumbnailUrl": "https://ahmad.eposwala.com/assets/intro-poster.jpg",
+      "uploadDate": "2026-12-22",
+      "duration": "PT1M34S",
+      "contentUrl": "https://ahmad.eposwala.com/assets/intro.mp4",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Ahmad Hassan",
+        "url": "https://ahmad.eposwala.com/"
+      }
+    },
+    {
+      "@type": "VideoObject",
       "name": "Complete Poultry Farm Management Software Demo",
       "description": "Hen and broiler farm management software demo, from flocks and feed to sales and accounts.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ItCi3jAhlFQ/hqdefault.jpg",
@@ -300,6 +315,18 @@
   :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .caret { animation: none; } }
 
+  /* intro video */
+  .intro-grid { display: grid; grid-template-columns: minmax(0, 300px) 1fr; gap: 36px; align-items: center; }
+  .intro-video { width: 100%; aspect-ratio: 9 / 16; display: block; background: #000; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 20px 50px rgba(0,0,0,.35); object-fit: cover; }
+  .intro-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 12px; }
+  .intro-list li { padding-left: 22px; position: relative; color: var(--muted); }
+  .intro-list li::before { content: ">"; position: absolute; left: 0; color: var(--amber); font-family: var(--mono); font-weight: 700; }
+  .intro-list strong { color: var(--text); }
+  @media (max-width: 760px) {
+    .intro-grid { grid-template-columns: 1fr; gap: 24px; }
+    .intro-video { max-width: 320px; margin: 0 auto; }
+  }
+
   /* mobile menu button: hidden on desktop */
   .menu-btn { display: none; width: 44px; height: 44px; margin-right: -8px; padding: 0; background: none; border: 0; border-radius: 8px; color: var(--text); cursor: pointer; align-items: center; justify-content: center; }
   .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 22px; height: 2px; background: currentColor; border-radius: 2px; transition: transform .2s, opacity .2s; }
@@ -402,6 +429,31 @@
     <div class="stat"><b>5M+</b><span>daily transactions designed for</span></div>
     <div class="stat"><b>70%</b><span>faster deployments with CI/CD</span></div>
   </div>
+
+  <section id="intro">
+    <div class="eyebrow">/intro</div>
+    <h2>Meet me in 90 seconds</h2>
+    <p class="sub">A short video introduction: who I am, what I build and the systems I connect.</p>
+    <div class="intro-grid">
+      <video class="intro-video" controls playsinline preload="metadata" poster="assets/intro-poster.jpg" aria-label="Introduction video by Ahmad Hassan">
+        <source src="assets/intro.mp4" type="video/mp4">
+        <a href="assets/intro.mp4">Watch the introduction video</a>
+      </video>
+      <div>
+        <ul class="intro-list">
+          <li><strong>.NET, old and new.</strong> Web Forms and legacy VB applications through to modern .NET Core.</li>
+          <li><strong>Healthcare and fintech.</strong> Deep EDI work with X12, XML and FHIR, and the business rules behind them.</li>
+          <li><strong>ERP and CRM.</strong> Odoo, Oracle APEX and Salesforce, and integrating them with other systems.</li>
+          <li><strong>Front end.</strong> Angular, mostly, and React.</li>
+          <li><strong>Cloud and AI.</strong> Azure Logic Apps, Functions, Service Bus and Queue Storage, plus AWS, CI/CD pipelines, Azure AI Foundry agents and OCR.</li>
+        </ul>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Work with me</a>
+          <a class="btn" href="assets/Ahmad_Hassan_CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section id="stack">
     <div class="eyebrow">/stack</div>
