@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ahmad.eposwala.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -58,5 +58,337 @@
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
     </video:video>
+    <!-- PRODUCT VIDEOS:START -->
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HVonMU9YYuU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Best Mobile &amp; Laptop Shop Management Software | Complete Billing &amp; Inventory full Demo</video:title>
+      <video:description>Mobile Shop Software demo. Stock, repair jobs and customer credit for mobile phone shops. Inventory with stock in/out and low-stock alerts; Repair job sheets with IMEI tracking and customer status notifications; Customer ledger for credit and installments; Multi-branch, barcodes, expenses and daily profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/HVonMU9YYuU</video:player_loc>
+      <video:duration>646</video:duration>
+      <video:publication_date>2026-08-04T09:43:56-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/osq1BtwUHeE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Pharmacy management Software Pharmacy Software full Demo</video:title>
+      <video:description>Pharmacy Management Software demo. Medicine stock with batch and expiry tracking. Batch number and expiry date tracking; Low-stock and near-expiry alerts; Purchases, suppliers and returns; Barcode scanning, customer ledger and staff permissions.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/osq1BtwUHeE</video:player_loc>
+      <video:duration>597</video:duration>
+      <video:publication_date>2026-07-21T10:16:43-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/duWykyMl_h8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>College &amp; School Admission, Fee &amp; Exam Management Software full Demo</video:title>
+      <video:description>School Management Software demo. Admissions, fees, attendance and exams in one cloud system. Admissions and student, teacher and parent records; Fee management with dues, receipts and reminders; Daily attendance, exams, results and timetables; Homework, transport, staff payroll and accounts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/duWykyMl_h8</video:player_loc>
+      <video:duration>662</video:duration>
+      <video:publication_date>2026-07-28T13:06:47-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/lkzg8iROuOU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Restaurant POS &amp; Billing Software | Restaurant Management System Full Demo</video:title>
+      <video:description>Restaurant Management Software demo. POS, tables and kitchen orders for restaurants. POS billing on thermal and A4 printers; Dine-in, takeaway and home delivery orders; Table reservations and kitchen order tickets (KOT); Menu, raw-material stock, purchases and customer ledger.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/lkzg8iROuOU</video:player_loc>
+      <video:duration>323</video:duration>
+      <video:publication_date>2026-07-08T14:00:43-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-_Hux4d29XA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Best Poultry Farm Management Software in Pakistan 2026 | Daily Records, FCR, Feed &amp; Sales System</video:title>
+      <video:description>Poultry &amp; Broiler Farm Software demo. Flocks, feed, eggs, mortality and profit for poultry farms. Farms, sheds, flocks and batch records; Daily feed use, egg production, weight and growth; Mortality, vaccination and medicine records; Supplier and customer ledgers, daily to monthly reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-_Hux4d29XA</video:player_loc>
+      <video:duration>767</video:duration>
+      <video:publication_date>2026-08-03T05:59:39-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mc8k2yp8QOk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Dairy Farm Management Software Demo | Complete Dairy Farm Software Solution</video:title>
+      <video:description>Dairy Farm Management Software demo. Animal, milk, feed and health records for dairy farms. Per-animal records and daily milk production; Feed use, health, vaccination and treatment; Breeding, pregnancy and calving records; Animal and milk buying/selling with profit reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mc8k2yp8QOk</video:player_loc>
+      <video:duration>804</video:duration>
+      <video:publication_date>2026-09-18T06:11:48-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/z70D9mHBOgY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Clinic Management System | Patient Management &amp; Healthcare Software Full Demo</video:title>
+      <video:description>Clinic Management Software demo. Patients, appointments, prescriptions and billing for clinics. Patient records and EMR with history and prescriptions; Online appointments, doctors and staff; Lab tests, reports and medicine stock; POS billing, ledger, automatic backup and daily reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/z70D9mHBOgY</video:player_loc>
+      <video:duration>189</video:duration>
+      <video:publication_date>2026-07-08T14:41:21-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/V4Y8CqnxBJg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hotel management software |Hotel Software full Demo</video:title>
+      <video:description>Hotel Management Software demo. Rooms, bookings, guests and billing for hotels. Room bookings, reservations, check-in and check-out; Guest records, booking history and guest ledger; Room types, rates and advance payments; Billing, restaurant and room service, housekeeping status.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/V4Y8CqnxBJg</video:player_loc>
+      <video:duration>261</video:duration>
+      <video:publication_date>2023-04-04T00:40:38-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/r-NpVFDY9qs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Bookstore/Stationery Billing &amp; Inventory Software | Bookstore POS System full Demo</video:title>
+      <video:description>Book Shop Management Software demo. Stock, billing and credit for book shops. Full book stock and inventory management; Purchases, supplier returns and instant billing; Customer ledger for credit sales; Low-stock alerts and daily sales/profit reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/r-NpVFDY9qs</video:player_loc>
+      <video:duration>337</video:duration>
+      <video:publication_date>2026-07-28T10:10:49-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/_hGMiGloUc4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Paint Shop Management Software Full Demo</video:title>
+      <video:description>Paint Shop Management Software demo. Paint, hardware and variants, with colour mixing records. Stock for paints, hardware and other products; Colour mixing and product variant records; Purchases, supplier returns and customer ledger; Barcodes, low-stock alerts and daily profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/_hGMiGloUc4</video:player_loc>
+      <video:duration>289</video:duration>
+      <video:publication_date>2026-07-28T11:18:04-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/7SWyIS_p-tA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Toy Store Billing &amp; Inventory Management Software | Software Full Demo</video:title>
+      <video:description>Toy Shop Management Software demo. Stock, barcodes and billing for toy shops. Toy stock and inventory management; Barcode scanning and generation; Purchases, supplier returns and instant billing; Customer ledger and daily profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/7SWyIS_p-tA</video:player_loc>
+      <video:duration>282</video:duration>
+      <video:publication_date>2026-07-28T12:14:24-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/MyHZJqVYglQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Electric Store Billing &amp; Inventory Management System | Software Full Demo</video:title>
+      <video:description>Electric Shop Management Software demo. POS billing and stock for electrical goods. Fast POS invoices on thermal and A4 printers; Electrical product stock and barcodes; Purchases, supplier returns and customer ledger; Daily sales and profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/MyHZJqVYglQ</video:player_loc>
+      <video:duration>298</video:duration>
+      <video:publication_date>2026-07-28T10:18:37-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Z-EjN_b8ANg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cosmetics &amp; Beauty Shop POS System | Fast Billing &amp; Inventory full Demo</video:title>
+      <video:description>Cosmetics &amp; Beauty Shop Software demo. POS billing and stock for cosmetics and beauty shops. POS billing on thermal and A4 printers; Cosmetics and beauty product stock; Barcode scanning and generation; Purchases, customer ledger and daily profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Z-EjN_b8ANg</video:player_loc>
+      <video:duration>300</video:duration>
+      <video:publication_date>2026-07-28T10:28:08-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/R-Dg1MnLZV0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>clothes Shop Software | Garment Retail &amp; Wholesale Billing System Full Demo</video:title>
+      <video:description>Clothing &amp; Wholesale Software demo. Sizes, colours and variants for clothing wholesale and retail. Stock with size, colour and variant management; Wholesale and retail sales support; Purchases, supplier returns and customer ledger; Barcodes and daily sales/profit reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/R-Dg1MnLZV0</video:player_loc>
+      <video:duration>733</video:duration>
+      <video:publication_date>2026-07-13T09:33:49-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/nNUcWDQnvpg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Garments Shop Management Software | Complete Clothing Store POS &amp; Billing System</video:title>
+      <video:description>Garments Shop Management Software demo. Inventory, billing and accounts for garments shops. Garments inventory with low-stock information; Customer profiles, sales and billing; Purchases and sales records; Customer ledger and daily sales, purchase, profit and stock reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/nNUcWDQnvpg</video:player_loc>
+      <video:duration>664</video:duration>
+      <video:publication_date>2026-09-18T06:20:52-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/8zsAhxP6lSA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cash &amp; Carry Software | Cash &amp; Carry POS System | Cash &amp; Carry Management Software Full Demo</video:title>
+      <video:description>Cash &amp; Carry Management Software demo. Retail and wholesale sales for cash and carry stores. Retail and wholesale sales with price levels and discounts; Stock, barcodes and low-stock alerts; Customer and supplier ledgers with credit records; Expense management and multi-user roles.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/8zsAhxP6lSA</video:player_loc>
+      <video:duration>444</video:duration>
+      <video:publication_date>2026-07-08T12:51:45-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/L33BYg-ciTI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Sanitary &amp; Hardware Shop Billing &amp; Stock Control Software | full Demo</video:title>
+      <video:description>Sanitary Shop Management Software demo. Stock and accounts for sanitary and plumbing shops. Stock for sanitary, bathroom fittings and plumbing items; Barcode scanning and generation; Customer and supplier ledgers with payment records; Daily sales and profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/L33BYg-ciTI</video:player_loc>
+      <video:duration>290</video:duration>
+      <video:publication_date>2026-07-28T12:54:34-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/dLpQl4jj5ag/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tire Shop software Management Software Full Demo</video:title>
+      <video:description>Tire Shop Management Software demo. Tires, tubes and alloy wheels with size and brand records. POS billing on thermal and A4 printers; Tires, tubes and alloy wheels stock; Tire size, brand and model management; Barcodes, ledgers and daily profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/dLpQl4jj5ag</video:player_loc>
+      <video:duration>260</video:duration>
+      <video:publication_date>2026-07-28T13:50:23-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/NWcsYw62TN8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Fertilizer Shop POS &amp; Inventory Software | Fertilizer Management Software Demo</video:title>
+      <video:description>Fertilizer Shop Management Software demo. Stock and credit for fertilizer, seed and agri-medicine shops. Stock for fertilizer, seed, pesticides and farm products; Barcode scanning and generation; Purchases, supplier ledger and payment records; Customer ledger and daily profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/NWcsYw62TN8</video:player_loc>
+      <video:duration>329</video:duration>
+      <video:publication_date>2026-07-08T13:54:53-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/tY2s7e0GLRs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Complete Hen &amp; Broiler Farm Accounting Software in Pakistan 2026 | full demo</video:title>
+      <video:description>Layer Farm Management Software demo. Birds, feed, eggs and profit for layer farms. Birds and batches with mortality and adjustments; Feed stock, consumption and feed cost; Daily egg production records; Sales, expenses and profit/loss reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/tY2s7e0GLRs</video:player_loc>
+      <video:duration>767</video:duration>
+      <video:publication_date>2026-08-19T11:15:43-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/rf6ML2Mnywg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hatch &amp; FeedTrack: Poultry Farm &amp; Feed Management Accounting Software</video:title>
+      <video:description>Hatchery Management Software demo. Egg setting, hatch tracking and chick sales for hatcheries. Egg setting and hatch date records; Fertility and hatchability tracking; Incubator and hatcher records with temperature and humidity; Chick sales, ledgers and batch-wise reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/rf6ML2Mnywg</video:player_loc>
+      <video:duration>612</video:duration>
+      <video:publication_date>2026-08-31T12:53:16-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/_xv4FOdOp9o/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>poultry Feed Track : Easy Accounting &amp; Record Keeping Software | full Demo</video:title>
+      <video:description>FeedTrack Feed Management Software demo. Feed stock and consumption tracking per animal. Animal counts and feed stock; Daily feeding and consumption per animal; Feed purchases, suppliers and store management; Low-stock alerts and animal weight/production records.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/_xv4FOdOp9o</video:player_loc>
+      <video:duration>504</video:duration>
+      <video:publication_date>2026-08-19T13:24:52-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mjzpDE_Wuls/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Ghala Mandi Software: Complete Accounting System for Commission Agents &amp; Arhti | full Demo</video:title>
+      <video:description>Ghala Mandi Management Software demo. Grain market accounts for commission agents (arhti). Farmer, commission agent and customer records; Wheat, rice, maize, sugar and other commodities; Weight and rate based billing with receipts; Ledgers, commission, reminders and period reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mjzpDE_Wuls</video:player_loc>
+      <video:duration>439</video:duration>
+      <video:publication_date>2026-08-31T05:36:45-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/lzc5MK6ucbo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Candy &amp; biscuits factory Software | Free Software full Demo</video:title>
+      <video:description>Candy &amp; Biscuits Factory Software demo. Production, recipes and stock for confectionery factories. Production plans and batches; Raw material purchases and stock; Recipes and ingredient usage per product; Finished goods, wastage, sales and customer ledger.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/lzc5MK6ucbo</video:player_loc>
+      <video:duration>190</video:duration>
+      <video:publication_date>2023-04-02T18:12:38-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/4TEFvLmH33o/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Soap factory management Software | Free Software full Demo</video:title>
+      <video:description>Soap Factory Management Software demo. Production, recipes and stock for soap factories. Soap production and batch management; Raw material purchases and stock; Product recipes and ingredient usage; Finished goods, wastage, sales and customer ledger.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/4TEFvLmH33o</video:player_loc>
+      <video:duration>206</video:duration>
+      <video:publication_date>2023-04-04T00:50:42-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/z5FlwanhJII/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cold Storage Management Software |Cold Management System FullDemo</video:title>
+      <video:description>Cold Storage Management Software demo. Stock, batches, expiry and storage locations for cold stores. Stock in/out for cold storage products; Batch number and expiry tracking; Cold room and storage location management; Low-stock and expiry alerts, barcodes and ledgers.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/z5FlwanhJII</video:player_loc>
+      <video:duration>109</video:duration>
+      <video:publication_date>2026-07-08T14:59:23-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/0IPsu8_-H8E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Bike Installment Management Software | Easy EMI &amp; Payment Tracking | Full Demo</video:title>
+      <video:description>Motorbike Installment Software demo. Cash and installment motorbike sales with recovery tracking. Cash and installment sales; Customer profile, KYC and guarantor details; Down payment, monthly installments, due dates and reminders; Engine and chassis numbers, receipts and customer ledger.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0IPsu8_-H8E</video:player_loc>
+      <video:duration>664</video:duration>
+      <video:publication_date>2026-08-11T07:51:55-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/p5Oip_fcnc4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Electronic Installments Management Software | Sales, Installments, Payments &amp; Reports| full Demo</video:title>
+      <video:description>Electronics Installments Software demo. Installment sales and recovery for electronics shops. Electronics stock and inventory; Installment sales with advance and down payment; Automatic monthly installments and recovery tracking; Late installment alerts, cash vs installment reports, barcodes.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/p5Oip_fcnc4</video:player_loc>
+      <video:duration>664</video:duration>
+      <video:publication_date>2026-08-11T07:39:02-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/iU-AwLidAJg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>ISP Internet Service Provider Billing Software | Internet &amp; Cable Billing Software foll Demo</video:title>
+      <video:description>ISP Billing Management Software demo. Packages, monthly bills and recovery for internet providers. Internet packages and plans, monthly billing; Online and cash payment tracking, paid and pending bills; Expired and pending subscribers at a glance; SMS and WhatsApp reminders, recovery and income reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/iU-AwLidAJg</video:player_loc>
+      <video:duration>334</video:duration>
+      <video:publication_date>2026-08-19T11:35:59-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kG0SNmBSB_w/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Saloon &amp; Beauty Salon Management Software | saloon software ful Demo</video:title>
+      <video:description>Salon &amp; Beauty Salon Software demo. Appointments, billing and staff commission for salons. POS billing on thermal and A4 printers; Appointment booking and scheduling; Customer profiles and service history; Staff commission, payroll, inventory and reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/kG0SNmBSB_w</video:player_loc>
+      <video:duration>263</video:duration>
+      <video:publication_date>2026-07-16T09:30:38-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/IxWw7Fm1reA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tailor Management Software | Tailor software full Demo</video:title>
+      <video:description>Tailor Management Software demo. Orders, measurements and delivery tracking for tailors. Customer orders and measurements; Order status: pending, in progress, ready, delivered; Delivery dates, reminders, advance and balance payments; Receipts on thermal and A4, ledger, expenses, daily reports.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/IxWw7Fm1reA</video:player_loc>
+      <video:duration>264</video:duration>
+      <video:publication_date>2023-04-04T00:53:27-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/VkO1z-edHoE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Gym Software: Attendance, Billing &amp; Member Management All-in-One | Gym software full Demo</video:title>
+      <video:description>Gym Management Website demo. A responsive, SEO-friendly website for gyms. Responsive on mobile, tablet and desktop; Membership plans, online registration and renewals; Trainer profiles, class timetable, gallery and videos; Contact form and Google Map.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/VkO1z-edHoE</video:player_loc>
+      <video:duration>221</video:duration>
+      <video:publication_date>2026-07-20T08:24:57-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/fMcHL808L8A/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cricket Arena &amp; Turf Booking Website | Sports Club Management System Full Demo</video:title>
+      <video:description>Cricket Arena Website demo. A responsive website with online ground booking. Responsive on mobile, tablet and desktop; Online ground booking with time slots; Membership, tournaments, matches and events; Teams, players, coaches, gallery and highlights.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/fMcHL808L8A</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-07-29T06:59:32-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@eposwala">Eposwala</video:uploader>
+    </video:video>
+    <!-- PRODUCT VIDEOS:END -->
   </url>
 </urlset>
